@@ -1,0 +1,40 @@
+package creational.prototype.employee;
+
+public class Address implements Cloneable {
+    private String street;
+    private String pincode;
+
+    public Address(String street, String pincode) {
+        this.street = street;
+        this.pincode = pincode;
+    }
+
+    public String getStreet() {
+        return street;
+    }
+
+    public void setStreet(String street) {
+        this.street = street;
+    }
+
+    public String getPincode() {
+        return pincode;
+    }
+
+    public void setPincode(String pincode) {
+        this.pincode = pincode;
+    }
+
+    @Override
+    public String toString() {
+        return "Address{" +
+                "street='" + street + '\'' +
+                ", pincode='" + pincode + '\'' +
+                '}';
+    }
+
+    @Override
+    public Object clone() throws CloneNotSupportedException {
+        return super.clone();
+    }
+}
